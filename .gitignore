@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment Variables - NEVER COMMIT
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+
+# API Keys & Secrets
+*.pem
+*.key
+secrets.json
+config/secrets/
+credentials.json
+
+# Build Outputs
+dist/
+build/
+.next/
+out/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Database
+*.sqlite
+*.db
+
+# Testing
+coverage/
+
+# Misc
+.cache/
+tmp/
+temp/
